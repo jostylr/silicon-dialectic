@@ -1,0 +1,18 @@
+---
+layout: page
+title: Musical projects
+description: "Listen to the Disco Zombie Janitor and follow two song cycles in the making."
+---
+<div class="experiment">
+  <div class="edition-cards">
+    {% assign projects = site.pages | where: 'layout', 'music-project' | sort: 'project_order' %}
+    {% for project in projects %}
+      <a class="edition-card" href="{{ project.url | relative_url }}">
+        <strong class="music-card-title">{{ project.title | escape }}</strong>
+        <p>{{ project.description | escape }}</p>
+        <span class="card-action">{{ project.action | escape }} →</span>
+      </a>
+    {% endfor %}
+  </div>
+  <p><a href="{{ '/music/feed.xml' | relative_url }}">Subscribe to all musical projects (Atom)</a></p>
+</div>

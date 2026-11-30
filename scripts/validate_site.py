@@ -80,6 +80,38 @@ class Page(HTMLParser):
             self.title += data
 
 
+def check_music_feeds(site, public_root):
+    music = ROOT / 'music'
+    all_entries = set()
+    expected_feeds = {}
+    for project in music.iterdir():
+        if not project.is_dir():
+            continue
+        entries = set()
+        for path in project.rglob('*.md'):
+            data = frontmatter(path.read_text())
+            route = data.get('permalink') or '/' + path.relative_to(ROOT).with_suffix('.html').as_posix()
+            if data.get('published') == 'false':
+                check(not (site / route.lstrip('/')).exists(), f'Draft was published: {route}')
+            elif data.get('music_updated'):
+                entries.add(public_root + route)
+        expected_feeds[f'music/{project.name}/feed.xml'] = entries
+        all_entries.update(entries)
+    expected_feeds['music/feed.xml'] = all_entries
+
+    atom = '{http://www.w3.org/2005/Atom}'
+    for name, expected in expected_feeds.items():
+        try:
+            feed = ET.parse(site / name)
+            items = feed.findall(atom + 'entry')
+            links = [item.find(atom + 'link').get('href') for item in items]
+            dates = [item.findtext(atom + 'updated', '') for item in items]
+            check(set(links) == expected and len(links) == len(expected), f'{name}: wrong music entries')
+            check(all(dates) and dates == sorted(dates, reverse=True), f'{name}: wrong update order')
+        except (OSError, ET.ParseError, AttributeError) as error:
+            check(False, f'{name}: invalid music feed: {error}')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--site', default='_site')
@@ -226,6 +258,7 @@ def main():
                     check(all(item.findtext('a:published', '', atom).startswith('2026-09-18') for item in items), f'{edition_path}: feed misdates new writing')
                 except (ET.ParseError, AttributeError) as error:
                     check(False, f'{edition_path}: invalid Atom feed: {error}')
+        check_music_feeds(site, site_url + base)
         sitemap = site / 'sitemap.xml'
         check(sitemap.exists(), 'Missing sitemap')
         if sitemap.exists():

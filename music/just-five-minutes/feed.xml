@@ -1,0 +1,6 @@
+---
+layout: null
+sitemap: false
+title: Just Five Minutes
+---
+{% include music-feed.xml %}

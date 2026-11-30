@@ -2,6 +2,8 @@
 layout: article
 title: "The Cleaning Dead: An Experiment in Human–AI Storytelling"
 date: 2026-11-25
+kind: note
+music_updated: "2026-11-25"
 entry_id: the-cleaning-dead
 permalink: /the-cleaning-dead/
 description: "A ten-song disco-horror musical, with its complete lyrics and a reflection on human–AI collaboration, elemental magic, entropy, grief, and renewal."
@@ -26,6 +28,8 @@ In a world where earth can give life to broken things, air can awaken an insatia
 [Listen to the complete musical on YouTube](https://www.youtube.com/playlist?list=PLRuDihD_WDic). The songs below follow the story's order: the four-song prequel, *Before the Graveyard Shift*, followed by the original six-song *Cleaning Dead*. Each lyric excerpt opens onto the complete text, including the performance directions used in making the songs.
 
 <!--more-->
+
+[Visit the project and individual song notes]({{ '/music/the-cleaning-dead/' | relative_url }}).
 
 <style>
 details.song-lyrics { margin: 1rem 0 2rem; padding: .75rem 1rem; border: 1px solid currentColor; border-radius: .25rem; }

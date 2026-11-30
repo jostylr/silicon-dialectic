@@ -9,7 +9,11 @@
 <link rel="canonical" href="{%- include snippets/page-url.html -%}">
 
 {%- assign _paths_rss = site.paths.rss | default: site.data.variables.default.paths.rss -%}
-{%- if page.collection == 'v1_5' or page.edition_key == 'v15' -%}
+{%- if page.music_project -%}
+  {%- assign _paths_rss = '/music/' | append: page.music_project | append: '/feed.xml' -%}
+{%- elsif page.nav_key == 'music' -%}
+  {%- assign _paths_rss = '/music/feed.xml' -%}
+{%- elsif page.collection == 'v1_5' or page.edition_key == 'v15' -%}
   {%- assign _paths_rss = '/v1.5/feed.xml' -%}
 {%- elsif page.collection == 'v2' or page.edition_key == 'v2' -%}
   {%- assign _paths_rss = '/v2/feed.xml' -%}

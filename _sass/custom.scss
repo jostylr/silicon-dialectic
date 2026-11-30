@@ -88,3 +88,8 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible { outline: 3px s
 .experiment a.edition-card:hover h3 { text-decoration: underline; text-underline-offset: .2em; }
 .header .navigation__item--active a, .header a:hover { color: #f1c19c; }
 .header .navigation__item--active::after { border-color: #f1c19c; }
+
+.music-card-title { font: 500 1.55rem/1.2 Georgia, serif; }
+.music-calendar { overflow-x: auto; }
+.music-calendar table { width: 100%; }
+.music-calendar td:first-child { white-space: nowrap; }

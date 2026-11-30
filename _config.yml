@@ -199,6 +199,23 @@ exclude:
 
 defaults:
   - scope:
+      path: "music"
+    values:
+      layout: music-item
+      nav_key: music
+  - scope:
+      path: "music/the-cleaning-dead"
+    values:
+      music_project: the-cleaning-dead
+  - scope:
+      path: "music/just-five-minutes"
+    values:
+      music_project: just-five-minutes
+  - scope:
+      path: "music/250-americana-christmas"
+    values:
+      music_project: 250-americana-christmas
+  - scope:
       path: ""
       type: posts
     values:

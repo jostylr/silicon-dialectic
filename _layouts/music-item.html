@@ -1,0 +1,9 @@
+---
+layout: page
+---
+{% assign project_pages = site.pages | where: 'music_project', page.music_project %}
+{% assign project = project_pages | where: 'layout', 'music-project' | first %}
+<div class="article__content">
+  <p><a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a>{% if page.track %} · Song {{ page.track }}{% endif %}{% if page.genre %} · {{ page.genre | escape }}{% endif %}</p>
+  {{ content }}
+</div>

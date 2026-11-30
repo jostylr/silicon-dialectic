@@ -1,0 +1,48 @@
+---
+layout: page
+---
+{% assign project_pages = site.pages | where: 'music_project', page.music_project %}
+{% assign notes = project_pages | where: 'kind', 'note' | sort: 'music_updated' | reverse %}
+{% assign songs = project_pages | where: 'kind', 'song' | sort: 'track' %}
+<div class="article__content">
+  {{ content }}
+  <p><a href="{{ page.url | append: 'feed.xml' | relative_url }}">Subscribe to {{ page.title | escape }} (Atom)</a></p>
+  <h2>Notes and reflections</h2>
+  <ul>
+    {% for note in notes %}
+      <li><a href="{{ note.url | relative_url }}">{{ note.title | escape }}</a></li>
+    {% endfor %}
+  </ul>
+  {% if page.calendar %}
+    <h2>The Christmas calendar</h2>
+    <p>Target dates for writing and recording. Linked titles open the accompanying essays.</p>
+    <div class="music-calendar" tabindex="0" role="region" aria-label="Song calendar">
+      <table>
+        <thead><tr><th scope="col">Day</th><th scope="col">Period</th><th scope="col">Working title</th><th scope="col">Proposed sound</th></tr></thead>
+        <tbody>
+          {% for slot in page.calendar %}
+            {% assign song = songs | where: 'track', forloop.index | first %}
+            <tr>
+              <td>{{ slot.target | date: '%b %-d' }}</td><td>{{ slot.period | escape }}</td>
+              <td>{% if song %}<a href="{{ song.url | relative_url }}">{{ song.title | escape }}</a>{% else %}{{ slot.title | escape }}{% endif %}</td>
+              <td>{{ slot.genre | escape }}</td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  {% else %}
+    <h2>{{ page.track_heading | default: 'Songs in story order' }}</h2>
+    <ol>
+      {% for song in songs %}
+        <li><a href="{{ song.url | relative_url }}">{{ song.title | escape }}</a>{% if song.genre %} · {{ song.genre | escape }}{% endif %}</li>
+      {% endfor %}
+    </ol>
+  {% endif %}
+  {% assign finale = project_pages | where: 'kind', 'compilation' | first %}
+  {% if finale %}
+    <h2>The compilation</h2>
+    <p><a href="{{ finale.url | relative_url }}">{{ finale.title | escape }}</a></p>
+  {% endif %}
+  <p><a href="{{ '/music/' | relative_url }}">All musical projects</a></p>
+</div>

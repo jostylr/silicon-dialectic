@@ -20,9 +20,13 @@ Each essay keeps its original prompt verbatim. v1.5 edits the existing entry, in
 
 The voices are literary roles. The comparison is an editorial experiment, not a controlled model benchmark; the new work was not blinded to the archive. See the About page for provenance and limitations.
 
-## Standalone work
+## Musical projects
 
-`the-cleaning-dead.md` is a November 2026 standalone article at `/the-cleaning-dead/`, featured on the homepage. It uses the standard article layout and preserves the ten selected songs' complete lyric text inside native HTML `details` sections. It is separate from the fixed 31-entry July archive and its editions; it does not use the edition manifest or sequence navigation.
+The hub at `/music/` lists the projects in `music/`. Each project has an `index.md`, a `songs/` directory, a `notes/` directory for working notes and reflections, and an Atom feed. The combined feed is at `/music/feed.xml`. The original Cleaning Dead article lives in its project’s notes directory and retains its public address, `/the-cleaning-dead/`, and its complete lyrics.
+
+To add a song, create a Markdown file in the project's songs directory with a title, description, `kind: song`, and numeric `track`. Notes and reflections use `kind: note`. Set `music_updated` to a quoted ISO date when publishing or revising an item. That date orders both feeds. Use the same URL for revisions so feed readers recognize the item.
+
+The Americana project’s calendar lives in its index. Each target has a corresponding song file. The remaining worksheets have `published: false` so the calendar can announce the plan while readers see only finished essays. Expand a worksheet, remove that flag, and set `music_updated` when it is ready. The calendar finds the essay by track number. Update the working title or proposed genre in the calendar if the arrangement changes.
 
 ## Local build
 
