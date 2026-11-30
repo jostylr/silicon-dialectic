@@ -11,7 +11,7 @@ calendar:
     genre: "Flute and voice"
   - target: "2026-11-30"
     period: "1492–1775"
-    title: "Who knows the river?"
+    title: "We Expect Great Things"
     genre: "Colonial ballad"
   - target: "2026-12-01"
     period: "1776–1785"
