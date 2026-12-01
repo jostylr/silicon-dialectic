@@ -1,6 +1,6 @@
 ---
 layout: "music-project"
-title: "250 Americana Christmas"
+title: "Americana Christmas 250"
 description: "Twenty-seven songs for the days leading up to Christmas, told by the people who grew, built, traded and made a life here."
 project_order: 3
 action: "Open the Christmas calendar"
@@ -15,7 +15,7 @@ calendar:
     genre: "Colonial ballad"
   - target: "2026-12-01"
     period: "1776–1785"
-    title: "The printer’s last sheet"
+    title: "The Printer’s Last Sheet"
     genre: "Broadside ballad"
   - target: "2026-12-02"
     period: "1786–1795"
