@@ -19,7 +19,7 @@ calendar:
     genre: "Broadside ballad"
   - target: "2026-12-02"
     period: "1786–1795"
-    title: "Pass the tune along"
+    title: "I Will Be Heard (Up Goes the Wheat)"
     genre: "Fuging tune"
   - target: "2026-12-03"
     period: "1796–1805"
