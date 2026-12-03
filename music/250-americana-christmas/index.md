@@ -23,7 +23,7 @@ calendar:
     genre: "Fuging tune"
   - target: "2026-12-03"
     period: "1796–1805"
-    title: "The letter in the bag"
+    title: "Will You Carry Away"
     genre: "Country dance tune"
   - target: "2026-12-04"
     period: "1806–1815"
