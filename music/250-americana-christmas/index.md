@@ -27,7 +27,7 @@ calendar:
     genre: "Country dance tune"
   - target: "2026-12-04"
     period: "1806–1815"
-    title: "A book we can sing"
+    title: "A Book We Can Sing (Hold the Light)"
     genre: "Shape-note hymn"
   - target: "2026-12-05"
     period: "1816–1825"
