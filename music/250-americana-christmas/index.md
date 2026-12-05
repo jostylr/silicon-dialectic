@@ -31,7 +31,7 @@ calendar:
     genre: "Shape-note hymn"
   - target: "2026-12-05"
     period: "1816–1825"
-    title: "Fifteen miles of towpath"
+    title: "Fifteen Miles of Towpath (Keep Her Moving)"
     genre: "Canal workers’ song"
   - target: "2026-12-06"
     period: "1826–1835"
