@@ -39,7 +39,7 @@ calendar:
     genre: "Fiddle jig and workers’ march"
   - target: "2026-12-07"
     period: "1836–1845"
-    title: "Room on the bench"
+    title: "Room on the Bench"
     genre: "Sacred Harp singing"
   - target: "2026-12-08"
     period: "1846–1855"
