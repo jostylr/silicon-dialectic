@@ -43,7 +43,7 @@ calendar:
     genre: "Sacred Harp singing"
   - target: "2026-12-08"
     period: "1846–1855"
-    title: "One more pull"
+    title: "One More Pull"
     genre: "Halyard shanty"
   - target: "2026-12-09"
     period: "1856–1865"
