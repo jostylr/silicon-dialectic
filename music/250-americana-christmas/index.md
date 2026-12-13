@@ -63,7 +63,7 @@ calendar:
     genre: "Brass band march, lament and waltz"
   - target: "2026-12-13"
     period: "1896–1905"
-    title: "Light after closing"
+    title: "How Far Can You Go?"
     genre: "Piano rag"
   - target: "2026-12-14"
     period: "1906–1915"
