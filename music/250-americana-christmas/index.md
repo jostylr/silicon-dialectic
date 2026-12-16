@@ -55,7 +55,7 @@ calendar:
     genre: "Community ballad with brass band"
   - target: "2026-12-11"
     period: "1876–1885"
-    title: "What the line will carry"
+    title: "What the Line Will Carry"
     genre: "Gilded Age operetta"
   - target: "2026-12-12"
     period: "1886–1895"
