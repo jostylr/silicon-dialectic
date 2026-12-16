@@ -75,7 +75,7 @@ calendar:
     genre: "Charleston"
   - target: "2026-12-16"
     period: "1926–1935"
-    title: "Keep the dancers on"
+    title: "What Have We Got Left?"
     genre: "Swing"
   - target: "2026-12-17"
     period: "1936–1945"
@@ -114,6 +114,8 @@ calendar:
     title: "The last porch light"
     genre: "Contemporary Americana"
 ---
+
+[Listen to the public Americana Christmas 250 playlist on Suno](https://suno.com/s/t3M1Bc52AhOegspv)
 
 From November 29 through Christmas Day 2026, the plan is one song a day. The first two reach back before the United States existed. The next twenty-five each take ten years, beginning in 1776. Each song starts in the troubles of its time and listens for the people who found a way through. That turn toward light is what makes this a Christmas project.
 
