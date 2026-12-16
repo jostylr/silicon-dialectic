@@ -11,6 +11,9 @@ music_updated: "2026-11-29"
 
 [Listen to “Seed for another winter” on Suno](https://suno.com/s/hrbUViKFhbEN0hq1)
 
+<details markdown="1">
+<summary>Read the full lyrics</summary>
+
 *Opening verse · one voice, a bare flute*
 
 At Mesa Verde the grinding stone<br>
@@ -73,6 +76,8 @@ One green leaf where the wind blew through.
 How much spring can a small hand hold?”<br>
 She kneels and holds hers by the leaf.<br>
 “Look how much, Mama. Look.”
+
+</details>
 
 ## The history behind the song
 

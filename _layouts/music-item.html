@@ -6,4 +6,24 @@ layout: page
 <div class="article__content">
   <p><a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a>{% if page.track %} · Song {{ page.track }}{% endif %}{% if page.genre %} · {{ page.genre | escape }}{% endif %}</p>
   {{ content }}
+  {% if page.music_project == '250-americana-christmas' and page.kind == 'song' %}
+    {% assign songs = project_pages | where: 'kind', 'song' | where_exp: 'song', 'song.published != false' | sort: 'track' %}
+    {% for song in songs %}
+      {% if song.url == page.url %}
+        {% assign next_song = songs[forloop.index] %}
+        {% break %}
+      {% endif %}
+      {% assign previous_song = song %}
+    {% endfor %}
+    {% if previous_song or next_song %}
+      <nav class="music-song-navigation" aria-label="Song navigation">
+        {% if previous_song %}
+          <a class="button button--outline-primary button--rounded" rel="prev" href="{{ previous_song.url | relative_url }}">Previous · {{ previous_song.title | escape }}</a>
+        {% endif %}
+        {% if next_song %}
+          <a class="button button--outline-primary button--rounded" rel="next" href="{{ next_song.url | relative_url }}">Next · {{ next_song.title | escape }}</a>
+        {% endif %}
+      </nav>
+    {% endif %}
+  {% endif %}
 </div>

@@ -93,3 +93,12 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible { outline: 3px s
 .music-calendar { overflow-x: auto; }
 .music-calendar table { width: 100%; }
 .music-calendar td:first-child { white-space: nowrap; }
+
+.music-song-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-top: 2rem;
+}
+
+.music-song-navigation [rel="next"] { margin-inline-start: auto; }
