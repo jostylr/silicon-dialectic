@@ -107,16 +107,24 @@ calendar:
     genre: "Melodic pop-punk"
   - target: "2026-12-24"
     period: "2006–2015"
-    title: "A room of my own to record in"
-    genre: "Bedroom pop"
+    title: "Is This Still Your Number?"
+    genre: "Indie pop-rock duet"
   - target: "2026-12-25"
     period: "2016–2025"
-    title: "The last porch light"
-    genre: "Contemporary Americana"
+    title: "Which Part Did You See?"
+    genre: "Electronic indie rock"
+  - label: "Epilogue I"
+    period: "2026–2035 (imagined)"
+    title: "And Then What?"
+    genre: "Progressive synth-rock"
+  - label: "Epilogue II"
+    period: "The far future (imagined)"
+    title: "What Shall We Grow?"
+    genre: "Celtic-influenced new-age pop"
 ---
 
 [Listen to the public Americana Christmas 250 playlist on Suno](https://suno.com/s/t3M1Bc52AhOegspv)
 
-From November 29 through Christmas Day 2026, the plan is one song a day. The first two reach back before the United States existed. The next twenty-five each take ten years, beginning in 1776. Each song starts in the troubles of its time and listens for the people who found a way through. That turn toward light is what makes this a Christmas project.
+From November 29 through Christmas Day 2026, the plan is one song a day. The first two reach back before the United States existed. The next twenty-five each take ten years, beginning in 1776. Each song starts in the troubles of its time and listens for the people who found a way through. That turn toward light is what makes this a Christmas project. Two epilogue songs continue beyond the historical calendar into an imagined next decade and a farther future.
 
 Each song will have a companion essay of roughly ten to twenty paragraphs. A decade looks different from a towpath, a kitchen, a print shop or a dance floor. The music should come from a sound people of the period would have known, changing from decade to decade wherever possible. The calendar gives the working subjects and arrangements.

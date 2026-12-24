@@ -23,7 +23,7 @@ layout: page
           {% for slot in page.calendar %}
             {% assign song = songs | where: 'track', forloop.index | first %}
             <tr>
-              <td>{{ slot.target | date: '%b %-d' }}</td><td>{{ slot.period | escape }}</td>
+              <td>{% if slot.label %}{{ slot.label | escape }}{% else %}{{ slot.target | date: '%b %-d' }}{% endif %}</td><td>{{ slot.period | escape }}</td>
               <td>{% if song %}<a href="{{ song.url | relative_url }}">{{ song.title | escape }}</a>{% else %}{{ slot.title | escape }}{% endif %}</td>
               <td>{{ slot.genre | escape }}</td>
             </tr>
