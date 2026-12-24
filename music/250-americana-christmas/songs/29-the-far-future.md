@@ -93,3 +93,5 @@ The two future songs both have people deciding what to do with capabilities they
 The finale needed more motion than I first gave it. I kept the soft voices and asked for a lilting beat under them, with harp-like plucks, light percussion and layers of singing that lift together. The movement carries into the last lines about planting. I wanted the end to feel light enough that you could imagine getting up and doing something after hearing it.
 
 The child writes the year beside her name and puts the pot by the window. At Mesa Verde the kernels had to last until spring. Here there are any number of ways to get fruit by morning, and the people who would want to sit under the tree may not even be born. The seed still goes into the soil. Someone will be coming after us.
+
+[Continue to the capstone · “Hold It Where They Can See”](../hold-it-where-they-can-see.html)
